@@ -11,7 +11,7 @@ Real-time environmental monitoring system using DHT11 sensor and Raspberry Pi wi
 *Click the image above to watch the full demonstration*
 
 ## 📖 Documentation
-- [Midterm Report](docs/Midterm_Report.pdf) - Complete technical documentation and implementation details
+- [Midterm Report](docs/Report.pdf) - Complete technical documentation and implementation details
 
 ## 🛠️ Technical Implementation
 
