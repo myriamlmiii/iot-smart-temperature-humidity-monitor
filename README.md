@@ -1,32 +1,24 @@
 # IoT Temperature & Humidity Monitoring System
 
-** IoT & Big Data Streaming **
+**CSC 3329 - Introduction to IoT & Big Data Streaming - Fall 2024**
 
-## 📋 Project Overview
 Real-time environmental monitoring system using DHT11 sensor and Raspberry Pi with web dashboard.
 
-**Team Members:**
-- Maria CHMITE
-- Salim EL GHERSSE
-- Meriem LMOUBARIKI  
-- Nouamane ZANBOUI
-- Abdellahi BEDDI
-
-**Supervisor:** Nabil BENAMAR
-
 ## 🎥 Project Demonstration
-[Link to your video demonstration]
+
+[![IoT Temperature & Humidity Monitoring System Demo](https://img.youtube.com/vi/CnK53f1SOVg/0.jpg)](https://youtube.com/shorts/CnK53f1SOVg)
+
+*Click the image above to watch the full demonstration*
 
 ## 📖 Documentation
-- [Midterm Report](docs/Midterm_Report.pdf) - Complete technical documentation
+- [Midterm Report](docs/Midterm_Report.pdf) - Complete technical documentation and implementation details
 
 ## 🛠️ Technical Implementation
-Based on our report, this project implements:
 
 ### Hardware Components
 - Raspberry Pi
 - DHT11 Temperature/Humidity Sensor
-- GPIO Pin connections
+- GPIO Pin connections (VCC, Data, Ground)
 
 ### Software Stack
 - Python with Flask web framework
@@ -41,11 +33,14 @@ Based on our report, this project implements:
 - Data export to CSV
 - Error handling and data validation
 
-## 📝 Project Details
-This was a midterm project for CSC 3329, demonstrating IoT principles including sensor integration, data streaming, and web-based monitoring systems.
+## 👥 Team
+- Maria CHMITE
+- Salim EL GHERSSE  
+- Meriem LMOUBARIKI
+- Nouamane ZANBOUI
+- Abdellahi BEDDI
 
-## 🔧 How It Works
-1. DHT11 sensor collects temperature/humidity data
-2. Raspberry Pi processes data via Python/Flask backend
-3. Real-time data served to web dashboard
-4. Users can view current readings and historical data
+**Supervised by:** Nabil BENAMAR
+
+## 📝 Project Details
+This midterm project for **CSC 3329 - Introduction to IoT & Big Data Streaming** demonstrates practical implementation of IoT principles including sensor integration, data streaming, and real-time web-based monitoring systems.
