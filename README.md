@@ -11,7 +11,7 @@ Real-time environmental monitoring system using DHT11 sensor and Raspberry Pi wi
 *Click the image above to watch the full demonstration*
 
 ## 📖 Documentation
-- [Report with all steps ](docs/Report.docx) - Complete technical documentation and implementation details
+- [Report with all steps ](https://github.com/myriamlmiii/iot-smart-temperature-humidity-monitor/blob/main/Report.docx) - Complete technical documentation and implementation details
 
 ## 🛠️ Technical Implementation
 
