@@ -1,0 +1,47 @@
+{
+  "input": [
+    7,
+    "°C"
+  ],
+  "output": {
+    "unit": "°C",
+    "series": [
+      {
+        "sample": 1,
+        "temp": 20,
+        "humidity": 41
+      },
+      {
+        "sample": 2,
+        "temp": 21,
+        "humidity": 42
+      },
+      {
+        "sample": 3,
+        "temp": 21,
+        "humidity": 45
+      },
+      {
+        "sample": 4,
+        "temp": 22,
+        "humidity": 48
+      },
+      {
+        "sample": 5,
+        "temp": 24,
+        "humidity": 50
+      },
+      {
+        "sample": 7,
+        "temp": 25,
+        "humidity": 55
+      }
+    ],
+    "latest": {
+      "sample": 7,
+      "temp": 25,
+      "humidity": 55
+    },
+    "rejected": 1
+  }
+}
